@@ -1,0 +1,6 @@
+#!/bin/sh
+# Waarschuwt (blokkeert niet) als een werkkader-blok in CLAUDE.md afwijkt.
+WERKKADER="${WERKKADER:-$HOME/.werkkader}"
+[ -f CLAUDE.md ] || exit 0
+${UV:-$HOME/.local/bin/uv} run --no-project --python 3.14 python "$WERKKADER/scripts/sync.py" --check . >&2 || echo "(waarschuwing, commit gaat door)" >&2
+exit 0

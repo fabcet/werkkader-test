@@ -1,0 +1,3 @@
+- Taal: Nederlands. Geen em-dashes.
+- Issues in GitHub, handoff per werkpakket.
+- Afronden: rebase op origin/main, ff-merge, nooit force-push.

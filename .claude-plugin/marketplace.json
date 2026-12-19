@@ -1,0 +1,12 @@
+{
+  "name": "werkkader-test",
+  "owner": { "name": "fabcet" },
+  "plugins": [
+    { "name": "werkkader", "source": "./plugins/werkkader", "description": "Rooktest: gedeelde skills en een hook die een spoor achterlaat" },
+    {
+      "name": "mattpocock-skills",
+      "source": { "source": "github", "repo": "mattpocock/skills", "sha": "24fe0ef7737efae15c87225755e9f6f5965e4888" },
+      "description": "Rooktest bewering 8: skills van Matt Pocock vastgezet op v1.3.1, niet de nieuwste (v1.3.2)"
+    }
+  ]
+}
